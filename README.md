@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 40 | 13 |
+| 41 | 13 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (5)
+- [Uncategorized](#uncategorized) (6)
 - [brute force](#brute-force) (5)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (1)
@@ -43,6 +43,7 @@
 | 2263A | [Min Max Game](https://codeforces.com/contest/2263/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/iharshilgupta/Codeforces-solutions/blob/HEAD/2263/A%20-%20Min%20Max%20Game/solution.cpp) |
 | 2292A | [Picnic for Two](https://codeforces.com/contest/2292/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/iharshilgupta/Codeforces-solutions/blob/HEAD/2292/A%20-%20Picnic%20for%20Two/solution.cpp) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/iharshilgupta/Codeforces-solutions/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/iharshilgupta/Codeforces-solutions/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 
 ### brute force
 
